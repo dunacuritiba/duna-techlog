@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* DUNA-techlog Clean Light Theme */
+    --background: 0 0% 99%;
+    --foreground: 240 10% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 10%;
+
+    /* DUNA-techlog Brand Orange (#F97316) */
+    --primary: 24.6 95% 53.1%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 240 5% 96%;
+    --secondary-foreground: 240 10% 10%;
+
+    --muted: 240 5% 96%;
+    --muted-foreground: 240 4% 46%;
+
+    --accent: 240 5% 94%;
+    --accent-foreground: 240 10% 10%;
+
+    --destructive: 356 75% 53%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 6% 90%;
+    --input: 240 6% 85%;
+    --ring: 24.6 95% 53.1%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    /* DUNA-techlog Charcoal Dark Theme (No Blue Tint) */
+    --background: 240 5% 7%; /* #121214 */
+    --foreground: 0 0% 98%;
+
+    --card: 240 4% 11%; /* #1c1c1f */
+    --card-foreground: 0 0% 98%;
+
+    --popover: 240 4% 11%;
+    --popover-foreground: 0 0% 98%;
+
+    /* Orange Primary in Dark Mode */
+    --primary: 24.6 95% 53.1%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 240 4% 16%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 240 4% 15%;
+    --muted-foreground: 240 5% 65%;
+
+    --accent: 240 4% 18%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 4% 18%; /* #2e2e32 */
+    --input: 240 4% 20%;
+    --ring: 24.6 95% 53.1%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased selection:bg-brand-100 selection:text-brand-900;
+  }
+}
